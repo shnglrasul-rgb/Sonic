@@ -34,3 +34,7 @@ java {
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21
 }
+processResources {
+    from('hero.bin') { into 'assets/heroforms/model' }
+    from(['hero0.png', 'hero1.png']) { into 'assets/heroforms/textures/entity' }
+}
