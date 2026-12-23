@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.heroforms.client.mixin","compatibilityLevel":"JAVA_21","client":["LivingRendererMixin"],"injectors":{"defaultRequire":1}}
