@@ -17,7 +17,9 @@ public class HeroFormsClient implements ClientModInitializer {
         KeyMapping[] keys = {
                 key("transform", GLFW.GLFW_KEY_R, category),
                 key("dash", GLFW.GLFW_KEY_G, category),
-                key("jump", GLFW.GLFW_KEY_V, category)
+                key("jump", GLFW.GLFW_KEY_V, category),
+                key("companion", GLFW.GLFW_KEY_H, category),
+                key("talk", GLFW.GLFW_KEY_T, category)
         };
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             for (int i = 0; i < keys.length; i++) {
