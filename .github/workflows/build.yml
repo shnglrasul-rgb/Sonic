@@ -9,6 +9,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - run: if [ -f update.zip ]; then unzip -o update.zip; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
